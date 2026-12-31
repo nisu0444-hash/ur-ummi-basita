@@ -1,0 +1,10 @@
+{
+  "name": "نور أمي باسطة",
+  "short_name": "نور أمي",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#faf7ef",
+  "theme_color": "#174b3a"
+}
